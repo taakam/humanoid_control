@@ -261,7 +261,7 @@ The trained policy successfully tracks continuous trajectories with smooth and s
 
 ## Example Tracking Video
 
-Add video/GIF link here.
+https://drive.google.com/file/d/1WPCOeVLpgXA7BklikHsgE9vtgFadv4TY/view?usp=sharing
 
 ---
 
