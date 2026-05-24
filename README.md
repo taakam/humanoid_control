@@ -267,9 +267,19 @@ Add video/GIF link here.
 
 ## Example Training Curves
 
-Add plots/screenshots here.
+### Position Tracking
 
----
+![Position Tracking](assets/tracking_reward.png)
+
+### Orientation Tracking
+
+![Orientation Tracking](assets/orientation_reward.png)
+
+### Motion Smoothness
+
+![Action Rate](assets/smoothness_action_rate.png)
+
+![Joint Velocity](assets/smoothness_joint_vel.png)
 
 # Repository Structure
 
