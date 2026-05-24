@@ -73,3 +73,19 @@ tests/
 # TacSL sensor
 **/tactile_record/*
 **/gelsight_r15_data/*
+
+# Local IsaacLab environments
+.env/
+venv/
+
+# Tensorboard / training artifacts
+events.out.tfevents.*
+
+# RL checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Generated trajectory videos / gifs
+*.mp4
+*.gif
